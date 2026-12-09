@@ -1,0 +1,1 @@
+Sparse ER graphs are trainable and not classically simulable.

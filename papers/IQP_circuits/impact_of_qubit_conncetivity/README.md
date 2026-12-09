@@ -1,0 +1,1 @@
+Qubit connectivity does not impact classical trainability.
